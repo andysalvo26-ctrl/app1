@@ -1,0 +1,249 @@
+{
+  "" : {
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Baseline-primary.dia",
+    "emit-module-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Baseline-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Baseline-primary-emit-module.dia",
+    "pch" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Baseline-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Baseline-primary.swiftdeps"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/AppConfig.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppConfig.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppConfig.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppConfig.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppConfig.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppConfig.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppConfig.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppConfig.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppConfig~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/AppViewModel.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppViewModel.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppViewModel.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppViewModel.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppViewModel.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppViewModel.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppViewModel.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppViewModel.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/AppViewModel~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/BaselineApp.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/BaselineApp.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/BaselineApp.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/BaselineApp.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/BaselineApp.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/BaselineApp.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/BaselineApp.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/BaselineApp.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/BaselineApp~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Design/Theme.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Theme.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Theme.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Theme.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Theme.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Theme.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Theme.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Theme.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Theme~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/LocalStore.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LocalStore.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LocalStore.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LocalStore.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LocalStore.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LocalStore.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LocalStore.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LocalStore.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LocalStore~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Models/CheckInModels.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInModels.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInModels.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInModels.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInModels.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInModels.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInModels.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInModels.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInModels~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Models/GuidanceModels.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceModels.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceModels.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceModels.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceModels.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceModels.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceModels.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceModels.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceModels~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Models/Preferences.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Preferences.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Preferences.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Preferences.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Preferences.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Preferences.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Preferences.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Preferences.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/Preferences~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Networking/APIClient.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/APIClient.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/APIClient.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/APIClient.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/APIClient.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/APIClient.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/APIClient.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/APIClient.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/APIClient~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/SessionManager.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SessionManager.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SessionManager.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SessionManager.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SessionManager.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SessionManager.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SessionManager.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SessionManager.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SessionManager~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/CheckInView.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInView.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInView.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInView.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInView.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInView.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInView.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInView.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/CheckInView~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/Components/GuidanceCard.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceCard.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceCard.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceCard.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceCard.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceCard.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceCard.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceCard.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceCard~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/Components/InlineBanner.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/InlineBanner.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/InlineBanner.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/InlineBanner.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/InlineBanner.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/InlineBanner.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/InlineBanner.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/InlineBanner.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/InlineBanner~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/Components/LoadingRow.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LoadingRow.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LoadingRow.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LoadingRow.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LoadingRow.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LoadingRow.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LoadingRow.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LoadingRow.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/LoadingRow~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/Components/OptionRow.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/OptionRow.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/OptionRow.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/OptionRow.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/OptionRow.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/OptionRow.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/OptionRow.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/OptionRow.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/OptionRow~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/Components/PrimaryButton.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PrimaryButton.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PrimaryButton.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PrimaryButton.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PrimaryButton.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PrimaryButton.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PrimaryButton.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PrimaryButton.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PrimaryButton~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/Components/SegmentedPicker.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SegmentedPicker.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SegmentedPicker.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SegmentedPicker.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SegmentedPicker.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SegmentedPicker.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SegmentedPicker.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SegmentedPicker.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SegmentedPicker~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/Components/SimpleTimerSheet.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SimpleTimerSheet.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SimpleTimerSheet.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SimpleTimerSheet.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SimpleTimerSheet.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SimpleTimerSheet.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SimpleTimerSheet.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SimpleTimerSheet.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SimpleTimerSheet~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/GuidanceView.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceView.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceView.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceView.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceView.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceView.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceView.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceView.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/GuidanceView~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/PreferencesView.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PreferencesView.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PreferencesView.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PreferencesView.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PreferencesView.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PreferencesView.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PreferencesView.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PreferencesView.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/PreferencesView~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/RootView.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/RootView.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/RootView.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/RootView.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/RootView.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/RootView.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/RootView.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/RootView.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/RootView~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/SummaryView.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SummaryView.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SummaryView.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SummaryView.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SummaryView.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SummaryView.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SummaryView.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SummaryView.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/SummaryView~partial.swiftmodule"
+  },
+  "/Users/andysalvo_1/Documents/GitHub/app1/ios/Baseline/Baseline/Views/WelcomeView.swift" : {
+    "const-values" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/WelcomeView.swiftconstvalues",
+    "dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/WelcomeView.d",
+    "diagnostics" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/WelcomeView.dia",
+    "index-unit-output-path" : "/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/WelcomeView.o",
+    "llvm-bc" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/WelcomeView.bc",
+    "object" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/WelcomeView.o",
+    "swift-dependencies" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/WelcomeView.swiftdeps",
+    "swiftmodule" : "/Users/andysalvo_1/Documents/GitHub/app1/.build/DerivedData/Build/Intermediates.noindex/Baseline.build/Debug-iphonesimulator/Baseline.build/Objects-normal/arm64/WelcomeView~partial.swiftmodule"
+  }
+}

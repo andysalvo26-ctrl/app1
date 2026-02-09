@@ -1,0 +1,12 @@
+	1	NAME: ShipFirst.
+	2	WE DO: Turn messy app ideas into locked build plans, then build and run.
+	3	FOR: Founders, creators, and operators with rough ideas or blank starts.
+	4	SO THEY CAN: Launch useful software fast without managing infrastructure, keys, or deployments.
+	5	INPUT: Archetype choice, Proceed or Elaborate, goals, constraints, must-haves, integrations.
+	6	OUTPUT: Scope, flows, data needs, acceptance checks, blockers, exclusions, lock-ready package.
+	7	FIRST SESSION: Deliver a draft in 30 seconds, then refine only decision-changing details.
+	8	LOCK RULE: No build starts until scope, blockers, and acceptance checks are approved.
+	9	RUNNING IT: We host, monitor, patch, back up, and support every customer app.
+	10	PRIVACY LINE: Tenant boundaries, encryption, logged support access, export and deletion controls.
+	11	V1 NON-GOALS: No bring-your-own cloud, customer keys, endless revisions, or unlocked builds.
+	12	NEXT 2 WEEKS: Run 15 concierge sessions; track draft completion, lock rate, clarifications, and cut low-value questions.
